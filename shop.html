@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Li-Ning – NỮ</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" />
+  <link rel="stylesheet" href="shop.css" />
+</head>
+
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg bg-light">
+  <div class="container-fluid">
+
+    <!-- Hamburger chỉ hiện trên mobile -->
+    <button class="btn d-lg-none me-2 p-0" type="button"
+            data-bs-toggle="offcanvas" data-bs-target="#mobileMenu">
+      <i class="bi bi-list" style="font-size: 26px;"></i>
+    </button>
+
+    <a class="navbar-brand mx-auto mx-lg-0" href="index.html">
+      <img src="https://theme.hstatic.net/1000312752/1001368650/14/logo_compact.png?v=395" height="40" alt="Logo" />
+    </a>
+
+    <!-- Icon bên phải (mobile) -->
+    <div class="d-flex align-items-center gap-2 d-lg-none">
+      <i class="bi bi-search" style="font-size: 20px;"></i>
+      <div class="position-relative">
+        <a href="login.html" class="text-dark">
+          <i class="bi bi-bag" style="font-size: 20px;"></i>
+        </a>
+        <span class="badge bg-danger position-absolute top-0 start-100 translate-middle" style="font-size: 9px;">0</span>
+      </div>
+      <img src="https://flagcdn.com/w40/vn.png" width="22" alt="VN" />
+    </div>
+
+    <!-- Menu desktop (ẩn trên mobile) -->
+    <div class="d-none d-lg-flex align-items-center w-100">
+      <ul class="navbar-nav mx-auto flex-nowrap">
+        <li class="nav-item"><a class="nav-link" href="index.html">MÔN THỂ THAO</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html">GIỚI THIỆU</a></li>
+        <li class="nav-item"><a class="nav-link" href="shop.html">THỜI TRANG</a></li>
+        <li class="nav-item"><a class="nav-link" href="shop.html">THỜI YOUNG</a></li>
+        <li class="nav-item"><a class="nav-link" href="shop.html">NAM</a></li>
+        <li class="nav-item"><a class="nav-link" href="shop.html">NỮ</a></li>
+        <li class="nav-item"><a class="nav-link" href="shop.html">OUTLET</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html">Hệ thống cửa hàng</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html">Tin Tức</a></li>
+      </ul>
+      <div class="d-flex align-items-center gap-3">
+        <a href="login.html" class="text-dark"><i class="bi bi-person" style="font-size: 20px;"></i></a>
+        <i class="bi bi-search" style="font-size: 18px; cursor: pointer;"></i>
+        <div class="position-relative">
+          <a href="login.html" class="text-dark"><i class="bi bi-bag" style="font-size: 18px;"></i></a>
+          <span class="badge bg-danger position-absolute top-0 start-100 translate-middle">0</span>
+        </div>
+        <img src="https://flagcdn.com/w40/vn.png" width="25" alt="VN Flag" />
+        <select class="form-select form-select-sm" style="width: 120px;">
+          <option>Ngôn ngữ</option>
+        </select>
+      </div>
+    </div>
+
+  </div>
+</nav>
+
+<!-- ===== OFFCANVAS MENU MOBILE ===== -->
+<div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu">
+  <div class="offcanvas-header border-bottom">
+    <img src="https://theme.hstatic.net/1000312752/1001368650/14/logo_compact.png?v=395" height="36" alt="Logo" />
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+  </div>
+  <div class="offcanvas-body p-0">
+    <ul class="list-unstyled mb-0">
+      <li class="border-bottom"><a href="index.html" class="d-block px-4 py-3 text-dark text-decoration-none fw-bold" style="font-size:14px; letter-spacing:1px;">MÔN THỂ THAO</a></li>
+      <li class="border-bottom"><a href="index.html" class="d-block px-4 py-3 text-dark text-decoration-none fw-bold" style="font-size:14px; letter-spacing:1px;">GIỚI THIỆU</a></li>
+      <li class="border-bottom"><a href="shop.html" class="d-block px-4 py-3 text-dark text-decoration-none fw-bold" style="font-size:14px; letter-spacing:1px;">THỜI TRANG</a></li>
+      <li class="border-bottom"><a href="shop.html" class="d-block px-4 py-3 text-dark text-decoration-none fw-bold" style="font-size:14px; letter-spacing:1px;">THỜI YOUNG</a></li>
+      <li class="border-bottom"><a href="shop.html" class="d-block px-4 py-3 text-dark text-decoration-none fw-bold" style="font-size:14px; letter-spacing:1px;">NAM</a></li>
+      <li class="border-bottom"><a href="shop.html" class="d-block px-4 py-3 text-dark text-decoration-none fw-bold" style="font-size:14px; letter-spacing:1px;">NỮ</a></li>
+      <li class="border-bottom"><a href="shop.html" class="d-block px-4 py-3 text-dark text-decoration-none fw-bold" style="font-size:14px; letter-spacing:1px;">OUTLET</a></li>
+      <li class="border-bottom"><a href="#" class="d-block px-4 py-3 text-dark text-decoration-none fw-bold" style="font-size:14px; letter-spacing:1px;">Hệ thống cửa hàng</a></li>
+      <li><a href="#" class="d-block px-4 py-3 text-dark text-decoration-none fw-bold" style="font-size:14px; letter-spacing:1px;">Tin Tức</a></li>
+    </ul>
+  </div>
+</div>
+
+<!-- ===== BOTTOM NAV MOBILE ===== -->
+<nav class="bottom-nav d-lg-none">
+  <a href="index.html" class="bottom-nav-item active">
+    <i class="bi bi-house"></i>
+    <span>Trang chủ</span>
+  </a>
+  <a href="#" class="bottom-nav-item">
+    <i class="bi bi-lightning"></i>
+    <span>Ưu đãi</span>
+  </a>
+  <a href="shop.html" class="bottom-nav-item">
+    <i class="bi bi-geo-alt"></i>
+    <span>Cửa hàng</span>
+  </a>
+  <a href="#" class="bottom-nav-item">
+    <i class="bi bi-chat-dots"></i>
+    <span>Nhắn tin</span>
+  </a>
+  <a href="tel:1900633083" class="bottom-nav-item">
+    <i class="bi bi-telephone"></i>
+    <span>Hotline</span>
+  </a>
+</nav>
+
+  <!-- ================= NỘI DUNG CHÍNH ================= -->
+  <div class="container-fluid py-3">
+
+    <!-- Breadcrumb -->
+    <nav aria-label="breadcrumb" class="bg-light p-2 mb-4">
+      <ol class="breadcrumb mb-0 small">
+        <li class="breadcrumb-item"><a href="index.html">Trang chủ</a></li>
+        <li class="breadcrumb-item"><a href="shop.html">Danh mục</a></li>
+        <li class="breadcrumb-item active">NỮ</li>
+      </ol>
+    </nav>
+
+    <div class="row">
+
+      <!-- ===== SIDEBAR BỘ LỌC ===== -->
+      <aside class="col-lg-3 col-md-4">
+        <h5 class="fw-bold mb-4">BỘ LỌC</h5>
+
+        <div class="accordion accordion-flush" id="sidebarFilters">
+
+          <!-- Loại sản phẩm -->
+          <div class="accordion-item border-0">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed fw-bold text-uppercase py-3" type="button"
+                data-bs-toggle="collapse" data-bs-target="#typeCollapse">
+                Loại Sản Phẩm
+              </button>
+            </h2>
+            <div id="typeCollapse" class="accordion-collapse collapse">
+              <div class="accordion-body p-0">
+                <ul class="list-unstyled ms-3">
+                  <li><a href="#" class="nav-link py-1 text-secondary">Giày Chạy Bộ</a></li>
+                  <li><a href="#" class="nav-link py-1 text-secondary">Giày Cầu Lông</a></li>
+                  <li><a href="#" class="nav-link py-1 text-secondary">Giày Lifestyle</a></li>
+                  <li><a href="#" class="nav-link py-1 text-secondary">Áo Thể Thao</a></li>
+                  <li><a href="#" class="nav-link py-1 text-secondary">Quần Thể Thao</a></li>
+                  <li><a href="#" class="nav-link py-1 text-secondary">Váy Tennis</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dòng sản phẩm -->
+          <div class="accordion-item border-0">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed fw-bold text-uppercase py-3" type="button"
+                data-bs-toggle="collapse" data-bs-target="#seriesCollapse">
+                Dòng Sản Phẩm
+              </button>
+            </h2>
+            <div id="seriesCollapse" class="accordion-collapse collapse">
+              <div class="accordion-body p-0">
+                <ul class="list-unstyled ms-3">
+                  <li><a href="#" class="nav-link py-1 text-secondary">BÓNG ĐÁ</a></li>
+                  <li><a href="#" class="nav-link py-1 text-secondary">BÓNG BÀN</a></li>
+                  <li><a href="#" class="nav-link py-1 text-secondary">BÓNG RỔ</a></li>
+                  <li><a href="#" class="nav-link py-1 text-secondary">CẦU LÔNG</a></li>
+                  <li><a href="#" class="nav-link py-1 text-secondary">CHẠY BỘ</a></li>
+                  <li><a href="#" class="nav-link py-1 text-secondary">CLB</a></li>
+                  <li><a href="#" class="nav-link py-1 text-secondary">LUYỆN TẬP</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Giới tính -->
+          <div class="accordion-item border-0">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed fw-bold text-uppercase py-3" type="button"
+                data-bs-toggle="collapse" data-bs-target="#genderCollapse">
+                Giới Tính
+              </button>
+            </h2>
+            <div id="genderCollapse" class="accordion-collapse collapse">
+              <div class="accordion-body p-0">
+                <ul class="list-unstyled ms-3">
+                  <li><a href="#" class="nav-link py-1 text-secondary">NAM</a></li>
+                  <li><a href="#" class="nav-link py-1 text-secondary">NỮ</a></li>
+                  <li><a href="#" class="nav-link py-1 text-secondary">TRẺ EM</a></li>
+                  <li><a href="#" class="nav-link py-1 text-secondary">UNISEX</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </aside>
+
+      <!-- ===== KHU VỰC SẢN PHẨM ===== -->
+      <main class="col-lg-9 col-md-8">
+
+        <!-- Banner danh mục -->
+        <div class="position-relative mb-4">
+          <img
+            src="https://file.hstatic.net/1000312752/collection/ttn-01-01-01-01_0480aa40017c481e87f81dedf893931c_master.png"
+            class="img-fluid w-100" alt="Thời trang nữ" />
+          <div class="position-absolute bottom-0 start-0 p-4 text-white">
+            <h2 class="display-6 fw-bold">THỜI TRANG NỮ</h2>
+          </div>
+        </div>
+
+        <!-- Tiêu đề + sắp xếp -->
+        <div class="d-flex justify-content-between align-items-center mb-4">
+          <h3 class="fw-bold">NỮ</h3>
+          <div class="d-flex align-items-center">
+            <span class="me-2 text-nowrap">Sắp xếp theo:</span>
+            <select class="form-select w-auto">
+              <option>Sản phẩm nổi bật</option>
+              <option>Giá: Tăng dần</option>
+              <option>Giá: Giảm dần</option>
+              <option>Tên: A-Z</option>
+              <option>Tên: Z-A</option>
+              <option>Cũ nhất</option>
+              <option>Mới nhất</option>
+              <option>Bán chạy nhất</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Lưới sản phẩm -->
+        <div class="product-grid">
+
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <img src="https://cdn.hstatic.net/products/1000312752/dsc00778_33af1f24252a4bbfb3aac0428804681e.jpg"
+                alt="Quần short Nữ P-AAPW038-3V" />
+            </div>
+            <div class="product-info">
+              <p class="product-name">Quần short Nữ P-AAPW038-3V</p>
+              <p class="product-price">412.364đ</p>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <img src="https://cdn.hstatic.net/products/1000312752/dsc00819_9b6f4c69fcd948b0aad86b2b8da50b91.jpg"
+                alt="Quần short Nữ P-AAPW038-1V" />
+            </div>
+            <div class="product-info">
+              <p class="product-name">Quần short Nữ P-AAPW038-1V</p>
+              <p class="product-price">412.364đ</p>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <img src="https://cdn.hstatic.net/products/1000312752/dsc00808_94efaed4c4924d8aa96c14fbdc44cfd4.jpg"
+                alt="Quần short Nam P-AAPW037-4V" />
+            </div>
+            <div class="product-info">
+              <p class="product-name">Quần short Nam P-AAPW037-4V</p>
+              <p class="product-price">451.636đ</p>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <img src="https://cdn.hstatic.net/products/1000312752/dsc00808_94efaed4c4924d8aa96c14fbdc44cfd4.jpg"
+                alt="Quần short Nam P-AAPW037-1V" />
+            </div>
+            <div class="product-info">
+              <p class="product-name">Quần short Nam P-AAPW037-1V</p>
+              <p class="product-price">451.636đ</p>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <img src="https://cdn.hstatic.net/products/1000312752/dsc00808_94efaed4c4924d8aa96c14fbdc44cfd4.jpg"
+                alt="Quần short Nam AAPQ037-1V" />
+            </div>
+            <div class="product-info">
+              <p class="product-name">Quần short Nam AAPQ037-1V</p>
+              <p class="product-price">451.636đ</p>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <img src="https://cdn.hstatic.net/products/1000312752/dsc00808_94efaed4c4924d8aa96c14fbdc44cfd4.jpg"
+                alt="Váy tennis Nữ ASKQ006-1V" />
+              <div class="sale-badge">GIẢM TỚI 10%</div>
+            </div>
+            <div class="product-info">
+              <p class="product-name">Váy tennis Nữ ASKQ006-1V</p>
+              <p class="product-price">412.364đ</p>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <img src="https://cdn.hstatic.net/products/1000312752/dsc00808_94efaed4c4924d8aa96c14fbdc44cfd4.jpg"
+                alt="Váy tennis Nữ ASKQ007-1V" />
+              <div class="sale-badge">GIẢM TỚI 10%</div>
+            </div>
+            <div class="product-info">
+              <p class="product-name">Váy tennis Nữ ASKQ007-1V</p>
+              <p class="product-price">412.364đ</p>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <img src="https://cdn.hstatic.net/products/1000312752/dsc00758_183852c8a0c846398583c96fedb1e11d.jpg"
+                alt="Váy tennis Nữ ASKQ008-4V" />
+              <div class="sale-badge">GIẢM TỚI 10%</div>
+            </div>
+            <div class="product-info">
+              <p class="product-name">Váy tennis Nữ ASKQ008-4V</p>
+              <p class="product-price">451.636đ</p>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <img
+                src="https://cdn.hstatic.net/products/1000312752/dsc00682_-_copy__2__0036c8a2f3d94b148d9f973cac6474f8.jpg"
+                alt="Bộ quần áo cầu lông Nam P-AATW075-2V" />
+              <div class="sale-badge">GIẢM TỚI 10%</div>
+            </div>
+            <div class="product-info">
+              <p class="product-name">Bộ quần áo cầu lông Nam P-AATW075-2V</p>
+              <p class="product-price">412.364đ</p>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <img
+                src="https://cdn.hstatic.net/products/1000312752/dsc00682_-_copy__2__0036c8a2f3d94b148d9f973cac6474f8.jpg"
+                alt="Bộ quần áo cầu lông Nam P-AATW075-2V" />
+              <div class="sale-badge">GIẢM TỚI 10%</div>
+            </div>
+            <div class="product-info">
+              <p class="product-name">Bộ quần áo cầu lông Nam P-AATW075-2V</p>
+              <p class="product-price">451.636đ</p>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <img
+                src="https://cdn.hstatic.net/products/1000312752/dsc00682_-_copy__2__0036c8a2f3d94b148d9f973cac6474f8.jpg"
+                alt="Bộ quần áo cầu lông Nam P-AATW075-2V" />
+              <div class="sale-badge">GIẢM TỚI 10%</div>
+            </div>
+            <div class="product-info">
+              <p class="product-name">Bộ quần áo cầu lông Nam P-AATW075-2V</p>
+              <p class="product-price">451.636đ</p>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-img-wrap">
+              <img src="https://cdn.hstatic.net/products/1000312752/dsc00778_33af1f24252a4bbfb3aac0428804681e.jpg"
+                alt="Quần short Nữ P-AAPW038-3V" />
+            </div>
+            <div class="product-info">
+              <p class="product-name">Quần short Nữ P-AAPW038-3V</p>
+              <p class="product-price">412.364đ</p>
+            </div>
+          </div>
+
+        </div>
+        <!-- /product-grid -->
+
+      </main>
+    </div>
+  </div>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="footer-top">
+
+      <div class="footer-col">
+        <h6 class="footer-heading">LI-NING DISTRIBUTOR IN VIET NAM</h6>
+        <div class="footer-divider"></div>
+        <ul class="footer-links">
+          <li><a href="#">GIỚI THIỆU</a></li>
+          <li><a href="#">HỆ THỐNG CỬA HÀNG</a></li>
+          <li><a href="#">THÔNG TIN LIÊN HỆ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h6 class="footer-heading">CHÍNH SÁCH BÁN HÀNG</h6>
+        <div class="footer-divider"></div>
+        <ul class="footer-links">
+          <li><a href="#">BẢO MẬT</a></li>
+          <li><a href="#">THANH TOÁN</a></li>
+          <li><a href="#">VẬN CHUYỂN</a></li>
+          <li><a href="#">ĐỔI TRẢ HÀNG MUA ONLINE</a></li>
+          <li><a href="#">ĐỔI TRẢ HÀNG MUA TẠI CỬA HÀNG</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h6 class="footer-heading">HỖ TRỢ KHÁCH HÀNG</h6>
+        <div class="footer-divider"></div>
+        <ul class="footer-links">
+          <li><a href="#">ĐIỀU KHOẢN DỊCH VỤ</a></li>
+          <li><a href="#">HƯỚNG DẪN MUA HÀNG</a></li>
+          <li><a href="#">HƯỚNG DẪN ĐO SIZE VÀ BẢO QUẢN</a></li>
+          <li><a href="#">HƯỚNG DẪN THANH TOÁN</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h6 class="footer-heading">NEWSLETTER</h6>
+        <div class="footer-divider"></div>
+        <p class="footer-newsletter-desc">Đăng ký nhận bản tin để cập nhật những tin tức mới về Li-Ning Distributor in
+          Vietnam</p>
+        <div class="footer-subscribe">
+          <input type="email" placeholder="Địa chỉ email của bạn" />
+          <button>Đăng ký</button>
+        </div>
+        <div class="footer-socials">
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-youtube"></i></a>
+          <a href="#"><i class="bi bi-tiktok"></i></a>
+        </div>
+        <img src="https://theme.hstatic.net/1000312752/1001368650/14/img-gov.png?v=396"
+          alt="Đã thông báo Bộ Công Thương" class="footer-bct" />
+      </div>
+
+    </div>
+    <div class="footer-bottom">
+      <p>Li-Ning Distributor in Vietnam &nbsp;|&nbsp; CÔNG TY TNHH QUỐC TẾ HẢI LONG &nbsp;|</p>
+      <p>Hotline : 1900633083 &nbsp;|&nbsp; <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="650c0b030a4b090c0b0c0b02130b250208040c094b060a08">[email&#160;protected]</a></p>
+      <p>| Địa Chỉ : T2,Khối DVTM, Tòa Handiresco, 31 Lê Văn Lương, Phường Thanh Xuân, Thành Phố Hà Nội, Việt Nam
+        MST/ĐKKD/QĐTL:0106129772 cấp lần đầu: ngày 21 tháng 03 năm 2013 tại Sở kế hoạch và Đầu tư TP. Hà Nội</p>
+      <p>| © Bản quyền thuộc về <a href="#">Li-Ning Distributor in Vietnam</a> | <a href="#">Powered by Haravan</a></p>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

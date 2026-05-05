@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Li-Ning Distributor in Vietnam</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg bg-light">
+  <div class="container-fluid">
+
+    <!-- Hamburger chỉ hiện trên mobile -->
+    <button class="btn d-lg-none me-2 p-0" type="button"
+            data-bs-toggle="offcanvas" data-bs-target="#mobileMenu">
+      <i class="bi bi-list" style="font-size: 26px;"></i>
+    </button>
+
+    <a class="navbar-brand mx-auto mx-lg-0" href="index.html">
+      <img src="https://theme.hstatic.net/1000312752/1001368650/14/logo_compact.png?v=395" height="40" alt="Logo" />
+    </a>
+
+    <!-- Icon bên phải (mobile) -->
+    <div class="d-flex align-items-center gap-2 d-lg-none">
+      <i class="bi bi-search" style="font-size: 20px;"></i>
+      <div class="position-relative"> 
+        <a href="login.html" class="text-dark">
+          <i class="bi bi-bag" style="font-size: 20px;"></i>
+        </a>
+        <span class="badge bg-danger position-absolute top-0 start-100 translate-middle" style="font-size: 9px;">0</span>
+      </div>
+      <img src="https://flagcdn.com/w40/vn.png" width="22" alt="VN" />
+    </div>
+
+    <!-- Menu desktop (ẩn trên mobile) -->
+    <div class="d-none d-lg-flex align-items-center w-100">
+      <ul class="navbar-nav mx-auto flex-nowrap">
+        <li class="nav-item"><a class="nav-link" href="index.html">MÔN THỂ THAO</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html">GIỚI THIỆU</a></li>
+        <li class="nav-item"><a class="nav-link" href="shop.html">THỜI TRANG</a></li>
+        <li class="nav-item"><a class="nav-link" href="shop.html">THỜI YOUNG</a></li>
+        <li class="nav-item"><a class="nav-link" href="shop.html">NAM</a></li>
+        <li class="nav-item"><a class="nav-link" href="shop.html">NỮ</a></li>
+        <li class="nav-item"><a class="nav-link" href="shop.html">OUTLET</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html">Hệ thống cửa hàng</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html">Tin Tức</a></li>
+      </ul>
+      <div class="d-flex align-items-center gap-3">
+        <a href="login.html" class="text-dark"><i class="bi bi-person" style="font-size: 20px;"></i></a>
+        <i class="bi bi-search" style="font-size: 18px; cursor: pointer;"></i>
+        <div class="position-relative">
+          <a href="login.html" class="text-dark"><i class="bi bi-bag" style="font-size: 18px;"></i></a>
+          <span class="badge bg-danger position-absolute top-0 start-100 translate-middle">0</span>
+        </div>
+        <img src="https://flagcdn.com/w40/vn.png" width="25" alt="VN Flag" />
+        <select class="form-select form-select-sm" style="width: 120px;">
+          <option>Ngôn ngữ</option>
+        </select>
+      </div>
+    </div>
+
+  </div>
+</nav>
+
+<!-- ===== OFFCANVAS MENU MOBILE ===== -->
+<div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu">
+  <div class="offcanvas-header border-bottom">
+    <img src="https://theme.hstatic.net/1000312752/1001368650/14/logo_compact.png?v=395" height="36" alt="Logo" />
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+  </div>
+  <div class="offcanvas-body p-0">
+    <ul class="list-unstyled mb-0">
+      <li class="border-bottom"><a href="index.html" class="d-block px-4 py-3 text-dark text-decoration-none fw-bold" style="font-size:14px; letter-spacing:1px;">MÔN THỂ THAO</a></li>
+      <li class="border-bottom"><a href="index.html" class="d-block px-4 py-3 text-dark text-decoration-none fw-bold" style="font-size:14px; letter-spacing:1px;">GIỚI THIỆU</a></li>
+      <li class="border-bottom"><a href="shop.html" class="d-block px-4 py-3 text-dark text-decoration-none fw-bold" style="font-size:14px; letter-spacing:1px;">THỜI TRANG</a></li>
+      <li class="border-bottom"><a href="shop.html" class="d-block px-4 py-3 text-dark text-decoration-none fw-bold" style="font-size:14px; letter-spacing:1px;">THỜI YOUNG</a></li>
+      <li class="border-bottom"><a href="shop.html" class="d-block px-4 py-3 text-dark text-decoration-none fw-bold" style="font-size:14px; letter-spacing:1px;">NAM</a></li>
+      <li class="border-bottom"><a href="shop.html" class="d-block px-4 py-3 text-dark text-decoration-none fw-bold" style="font-size:14px; letter-spacing:1px;">NỮ</a></li>
+      <li class="border-bottom"><a href="shop.html" class="d-block px-4 py-3 text-dark text-decoration-none fw-bold" style="font-size:14px; letter-spacing:1px;">OUTLET</a></li>
+      <li class="border-bottom"><a href="#" class="d-block px-4 py-3 text-dark text-decoration-none fw-bold" style="font-size:14px; letter-spacing:1px;">Hệ thống cửa hàng</a></li>
+      <li><a href="#" class="d-block px-4 py-3 text-dark text-decoration-none fw-bold" style="font-size:14px; letter-spacing:1px;">Tin Tức</a></li>
+    </ul>
+  </div>
+</div>
+
+<!-- ===== BOTTOM NAV MOBILE ===== -->
+<nav class="bottom-nav d-lg-none">
+  <a href="index.html" class="bottom-nav-item active">
+    <i class="bi bi-house"></i>
+    <span>Trang chủ</span>
+  </a>
+  <a href="#" class="bottom-nav-item">
+    <i class="bi bi-lightning"></i>
+    <span>Ưu đãi</span>
+  </a>
+  <a href="shop.html" class="bottom-nav-item">
+    <i class="bi bi-geo-alt"></i>
+    <span>Cửa hàng</span>
+  </a>
+  <a href="#" class="bottom-nav-item">
+    <i class="bi bi-chat-dots"></i>
+    <span>Nhắn tin</span>
+  </a>
+  <a href="tel:1900633083" class="bottom-nav-item">
+    <i class="bi bi-telephone"></i>
+    <span>Hotline</span>
+  </a>
+</nav>
+
+  <!-- ================= BANNER ================= -->
+  <div class="banner-wrap">
+    <img src="https://theme.hstatic.net/1000312752/1001368650/14/slideshow_1.jpg?v=396" alt="Banner" />
+  </div>
+
+  <!-- ================= MÔN THỂ THAO ================= -->
+  <section class="sports-section">
+    <h2 class="section-title">MÔN THỂ THAO</h2>
+    <div class="divider"></div>
+    <div class="carousel-wrapper">
+      <button class="arrow arrow-left" id="arrowLeft">&#8249;</button>
+      <div class="carousel-track" id="carouselTrack">
+        <div class="sport-card">
+          <img src="https://images.unsplash.com/photo-1554068865-24cecd4e34b8?w=400&h=560&fit=crop" alt="Pickleball" />
+          <div class="card-label"><span>PICKLEBALL</span><span class="arrow-icon">&raquo;</span></div>
+        </div>
+        <div class="sport-card">
+          <img src="https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?w=400&h=560&fit=crop" alt="Cầu lông" />
+          <div class="card-label"><span class="arrow-icon">&laquo;</span><span>Cầu lông</span></div>
+        </div>
+        <div class="sport-card">
+          <img src="https://images.unsplash.com/photo-1571008887538-b36bb32f4571?w=400&h=560&fit=crop" alt="Chạy bộ" />
+          <div class="card-label"><span class="arrow-icon">&laquo;</span><span>Chạy bộ</span></div>
+        </div>
+        <div class="sport-card">
+          <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&h=560&fit=crop" alt="Training" />
+          <div class="card-label"><span>TRAINING</span><span class="arrow-icon">&raquo;</span></div>
+        </div>
+        <div class="sport-card">
+          <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?w=400&h=560&fit=crop" alt="Bóng rổ" />
+          <div class="card-label"><span>BÓNG RỔ</span><span class="arrow-icon">&raquo;</span></div>
+        </div>
+        <div class="sport-card">
+          <img src="https://images.unsplash.com/photo-1535131749006-b7f58c99034b?w=400&h=560&fit=crop" alt="Golf" />
+          <div class="card-label"><span>GOLF</span><span class="arrow-icon">&raquo;</span></div>
+        </div>
+        <div class="sport-card">
+          <img src="https://images.unsplash.com/photo-1529516548873-9ce57c8f155e?w=400&h=560&fit=crop" alt="Bơi lội" />
+          <div class="card-label"><span>BƠI LỘI</span><span class="arrow-icon">&raquo;</span></div>
+        </div>
+        <div class="sport-card">
+          <img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?w=400&h=560&fit=crop" alt="Yoga" />
+          <div class="card-label"><span>YOGA</span><span class="arrow-icon">&raquo;</span></div>
+        </div>
+      </div>
+      <button class="arrow arrow-right" id="arrowRight">&#8250;</button>
+    </div>
+  </section>
+
+  <!-- ================= BANNER 2 ================= -->
+  <div class="banner-wrap">
+    <img src="https://theme.hstatic.net/1000312752/1001368650/14/flashsale_img.jpg?v=396" alt="Flash Sale" />
+  </div>
+
+  <!-- ================= BST CẦU LÔNG ================= -->
+  <section class="product-section">
+    <h2 class="product-section-title">BST CẦU LÔNG</h2>
+    <div class="product-grid">
+
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://cdn.hstatic.net/products/1000312752/dsc00778_33af1f24252a4bbfb3aac0428804681e.jpg"
+            alt="Quần short Nữ P-AAPW038-3V" />
+        </div>
+        <div class="product-info">
+          <p class="product-name">Quần short Nữ P-AAPW038-3V</p>
+          <p class="product-price">412.364đ</p>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://cdn.hstatic.net/products/1000312752/dsc00819_9b6f4c69fcd948b0aad86b2b8da50b91.jpg"
+            alt="Quần short Nữ P-AAPW038-1V" />
+        </div>
+        <div class="product-info">
+          <p class="product-name">Quần short Nữ P-AAPW038-1V</p>
+          <p class="product-price">412.364đ</p>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://cdn.hstatic.net/products/1000312752/dsc00808_94efaed4c4924d8aa96c14fbdc44cfd4.jpg"
+            alt="Quần short Nam P-AAPW037-4V" />
+        </div>
+        <div class="product-info">
+          <p class="product-name">Quần short Nam P-AAPW037-4V</p>
+          <p class="product-price">451.636đ</p>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://cdn.hstatic.net/products/1000312752/dsc00808_94efaed4c4924d8aa96c14fbdc44cfd4.jpg"
+            alt="Quần short Nam P-AAPW037-1V" />
+        </div>
+        <div class="product-info">
+          <p class="product-name">Quần short Nam P-AAPW037-1V</p>
+          <p class="product-price">451.636đ</p>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://cdn.hstatic.net/products/1000312752/dsc00808_94efaed4c4924d8aa96c14fbdc44cfd4.jpg"
+            alt="Quần short Nam AAPQ037-1V" />
+        </div>
+        <div class="product-info">
+          <p class="product-name">Quần short Nam AAPQ037-1V</p>
+          <p class="product-price">451.636đ</p>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://cdn.hstatic.net/products/1000312752/dsc00808_94efaed4c4924d8aa96c14fbdc44cfd4.jpg"
+            alt="Váy tennis Nữ ASKQ006-1V" />
+          <div class="sale-badge">GIẢM TỚI 10%</div>
+        </div>
+        <div class="product-info">
+          <p class="product-name">Váy tennis Nữ ASKQ006-1V</p>
+          <p class="product-price">412.364đ</p>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://cdn.hstatic.net/products/1000312752/dsc00808_94efaed4c4924d8aa96c14fbdc44cfd4.jpg"
+            alt="Váy tennis Nữ ASKQ007-1V" />
+          <div class="sale-badge">GIẢM TỚI 10%</div>
+        </div>
+        <div class="product-info">
+          <p class="product-name">Váy tennis Nữ ASKQ007-1V</p>
+          <p class="product-price">412.364đ</p>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://cdn.hstatic.net/products/1000312752/dsc00758_183852c8a0c846398583c96fedb1e11d.jpg"
+            alt="Váy tennis Nữ ASKQ008-4V" />
+          <div class="sale-badge">GIẢM TỚI 10%</div>
+        </div>
+        <div class="product-info">
+          <p class="product-name">Váy tennis Nữ ASKQ008-4V</p>
+          <p class="product-price">451.636đ</p>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://cdn.hstatic.net/products/1000312752/dsc00808_94efaed4c4924d8aa96c14fbdc44cfd4.jpg"
+            alt="Váy tennis Nữ ASKQ006-1V" />
+          <div class="sale-badge">GIẢM TỚI 10%</div>
+        </div>
+        <div class="product-info">
+          <p class="product-name">Váy tennis Nữ ASKQ006-1V</p>
+          <p class="product-price">412.364đ</p>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img
+            src="https://cdn.hstatic.net/products/1000312752/dsc00682_-_copy__2__0036c8a2f3d94b148d9f973cac6474f8.jpg"
+            alt="Bộ quần áo cầu lông Nam P-AATW075-2V" />
+          <div class="sale-badge">GIẢM TỚI 10%</div>
+        </div>
+        <div class="product-info">
+          <p class="product-name">Bộ quần áo cầu lông Nam P-AATW075-2V</p>
+          <p class="product-price">412.364đ</p>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img
+            src="https://cdn.hstatic.net/products/1000312752/dsc00682_-_copy__2__0036c8a2f3d94b148d9f973cac6474f8.jpg"
+            alt="Bộ quần áo cầu lông Nam P-AATW075-2V" />
+          <div class="sale-badge">GIẢM TỚI 10%</div>
+        </div>
+        <div class="product-info">
+          <p class="product-name">Bộ quần áo cầu lông Nam P-AATW075-2V</p>
+          <p class="product-price">451.636đ</p>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img
+            src="https://cdn.hstatic.net/products/1000312752/dsc00682_-_copy__2__0036c8a2f3d94b148d9f973cac6474f8.jpg"
+            alt="Bộ quần áo cầu lông Nam P-AATW075-2V" />
+          <div class="sale-badge">GIẢM TỚI 10%</div>
+        </div>
+        <div class="product-info">
+          <p class="product-name">Bộ quần áo cầu lông Nam P-AATW075-2V</p>
+          <p class="product-price">451.636đ</p>
+        </div>
+      </div>
+
+    </div>
+    <div class="product-view-more">
+      <a href="shop.html" class="btn-view-more">Xem tất cả</a>
+    </div>
+  </section>
+
+  <!-- ================= BANNER 3 ================= -->
+  <div class="banner-wrap">
+    <img
+      src="https://file.hstatic.net/1000312752/collection/artboard_1_copy_5_1391115173e34d3b8b960a11bd54c9dc_master.jpg"
+      alt="Pickleball Banner" />
+  </div>
+
+  <!-- ================= PICKLEBALL ================= -->
+  <section class="product-section pickleball">
+    <h2 class="product-section-title">PICKLEBALL</h2>
+    <div class="product-grid">
+
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img
+            src="https://cdn.hstatic.net/products/1000312752/imgi_2_image__17__21933b448e964f44a9bfa891aba87052_1024x1024_b4fd303c5b504176866c19a15b10cd9a.jpg"
+            alt="Vợt Pickleball Ultrapower 80Q" />
+        </div>
+        <div class="product-info">
+          <p class="product-name">Vợt Pickleball Ultrapower 80Q P-ACPV079-16</p>
+          <p class="product-price">4,123,636đ</p>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://product.hstatic.net/1000312752/product/acpv041-16__81d9680448114ac69f308425e7170090.jpg"
+            alt="Vợt Pickleball HyperSpeed 800S" />
+        </div>
+        <div class="product-info">
+          <p class="product-name">Vợt Pickleball HyperSpeed 800S ACPV041-16</p>
+          <p class="product-price">4,074,545đ</p>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://product.hstatic.net/1000312752/product/acpv007-16__816f6be06ac24cbc8d8d18be17425375.jpg"
+            alt="Vợt Pickleball Hyperpower 80C" />
+        </div>
+        <div class="product-info">
+          <p class="product-name">Vợt Pickleball Hyperpower 80C ACPV007-16</p>
+          <p class="product-price">4,074,545đ</p>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://product.hstatic.net/1000312752/product/acpv041-16__81d9680448114ac69f308425e7170090.jpg"
+            alt="Vợt Pickleball Hyperpower 50" />
+        </div>
+        <div class="product-info">
+          <p class="product-name">Vợt Pickleball Hyperpower 50 - ACPV015-16</p>
+          <p class="product-price">2,847,273đ</p>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://product.hstatic.net/1000312752/product/acpv025-13__a5215bca794a40f99bacfaae4280330b.jpg"
+            alt="Vợt Pickleball Hyperpower 20 ACPV025" />
+        </div>
+        <div class="product-info">
+          <p class="product-name">Vợt Pickleball Hyperpower 20 - ACPV025-13</p>
+          <p class="product-price">1,472,727đ</p>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://product.hstatic.net/1000312752/product/acpv021-16__c5cab58db3a34a3fb41919231de412ca.jpg"
+            alt="Vợt Pickleball Hyperpower 20 ACPV021" />
+        </div>
+        <div class="product-info">
+          <p class="product-name">Vợt Pickleball Hyperpower 20 - ACPV021-16</p>
+          <p class="product-price">1,472,727đ</p>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://product.hstatic.net/1000312752/product/acpv019-16__2ea8fc7954214a2695990ed189b502c0.jpg"
+            alt="Vợt Pickleball Hyperpower 20 ACPV019" />
+        </div>
+        <div class="product-info">
+          <p class="product-name">Vợt Pickleball Hyperpower 20 - ACPV019-16</p>
+          <p class="product-price">1,472,727đ</p>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img
+            src="https://cdn.hstatic.net/products/1000312752/imgi_2_image__17__21933b448e964f44a9bfa891aba87052_1024x1024_b4fd303c5b504176866c19a15b10cd9a.jpg"
+            alt="Vợt Pickleball Hypercontrol 8S" />
+        </div>
+        <div class="product-info">
+          <p class="product-name">Vợt Pickleball Hypercontrol 8S ACPV031-16</p>
+          <p class="product-price">4,074,545đ</p>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://product.hstatic.net/1000312752/product/acpv019-16__2ea8fc7954214a2695990ed189b502c0.jpg"
+            alt="Vợt Pickleball Hyperpower 20 ACPV021" />
+        </div>
+        <div class="product-info">
+          <p class="product-name">Vợt Pickleball Hyperpower 20 - ACPV021-16</p>
+          <p class="product-price">1,472,727đ</p>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://product.hstatic.net/1000312752/product/acpv021-16__c5cab58db3a34a3fb41919231de412ca.jpg"
+            alt="Vợt Pickleball Hyperpower 20 ACPV019" />
+        </div>
+        <div class="product-info">
+          <p class="product-name">Vợt Pickleball Hyperpower 20 - ACPV019-16</p>
+          <p class="product-price">1,472,727đ</p>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://product.hstatic.net/1000312752/product/acpv021-16__c5cab58db3a34a3fb41919231de412ca.jpg"
+            alt="Vợt Pickleball Hyperpower 20" />
+        </div>
+        <div class="product-info">
+          <p class="product-name">Vợt Pickleball Hyperpower 20 - ACPV019-16</p>
+          <p class="product-price">1,472,727đ</p>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="https://product.hstatic.net/1000312752/product/acpv025-13__a5215bca794a40f99bacfaae4280330b.jpg"
+            alt="Vợt Pickleball Hypercontrol 8S" />
+        </div>
+        <div class="product-info">
+          <p class="product-name">Vợt Pickleball Hypercontrol 8S ACPV031-16</p>
+          <p class="product-price">4,074,545đ</p>
+        </div>
+      </div>
+
+    </div>
+    <div class="product-view-more">
+      <a href="shop.html" class="btn-view-more">Xem tất cả</a>
+    </div>
+  </section>
+
+  <!-- ================= TIN TỨC ================= -->
+  <section class="news-section">
+    <div class="news-grid">
+
+      <div class="news-card">
+        <img src="https://cdn.hstatic.net/files/1000312752/article/900x900_45c178a4a6e5443489993f4a321e3110_large.jpg"
+          alt="Tin tức 1" />
+        <div class="news-body">
+          <p class="news-title">RA MẮT BỘ SƯU TẬP GIÀY SPORTS LIFE - SOFT SERIES 2026 - ÊM TRỌN MỌI BƯỚC ĐI!</p>
+          <p class="news-desc">Li-Ning chính thức ra mắt Bộ sưu tập giày Sports Life SOFT SERIES 2026 – ...</p>
+        </div>
+      </div>
+
+      <div class="news-card">
+        <img src="https://cdn.hstatic.net/files/1000312752/article/vuong__2fbe5caade3e4faf925a0df08dff4d52_large.png"
+          alt="Tin tức 2" />
+        <div class="news-body">
+          <p class="news-title">RA MẮT BST WINTER 2025 – LI-NING YOUNG - THỎA SỨC VUI CHƠI - TỰ TIN KHÔN LỚN</p>
+          <p class="news-desc">Mùa đông này, Li-Ning Young mang đến cho các bé bộ sưu tập Winter 2025 ...</p>
+        </div>
+      </div>
+
+      <div class="news-card">
+        <img src="https://cdn.hstatic.net/files/1000312752/article/vuong_3bdf6fb211ea460c8543306948594ae3_large.png"
+          alt="Tin tức 3" />
+        <div class="news-body">
+          <p class="news-title">OWN YOUR MOTION - LI-NING WINTER 2025 CHÍNH THỨC RA MẮT</p>
+          <p class="news-desc">Khi gió đầu mùa chạm khẽ, cũng là lúc hành trình mới bắt đầu. Li-Ning ...</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="footer-top">
+
+      <div class="footer-col">
+        <h6 class="footer-heading">LI-NING DISTRIBUTOR IN VIET NAM</h6>
+        <div class="footer-divider"></div>
+        <ul class="footer-links">
+          <li><a href="#">GIỚI THIỆU</a></li>
+          <li><a href="#">HỆ THỐNG CỬA HÀNG</a></li>
+          <li><a href="#">THÔNG TIN LIÊN HỆ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h6 class="footer-heading">CHÍNH SÁCH BÁN HÀNG</h6>
+        <div class="footer-divider"></div>
+        <ul class="footer-links">
+          <li><a href="#">BẢO MẬT</a></li>
+          <li><a href="#">THANH TOÁN</a></li>
+          <li><a href="#">VẬN CHUYỂN</a></li>
+          <li><a href="#">ĐỔI TRẢ HÀNG MUA ONLINE</a></li>
+          <li><a href="#">ĐỔI TRẢ HÀNG MUA TẠI CỬA HÀNG</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h6 class="footer-heading">HỖ TRỢ KHÁCH HÀNG</h6>
+        <div class="footer-divider"></div>
+        <ul class="footer-links">
+          <li><a href="#">ĐIỀU KHOẢN DỊCH VỤ</a></li>
+          <li><a href="#">HƯỚNG DẪN MUA HÀNG</a></li>
+          <li><a href="#">HƯỚNG DẪN ĐO SIZE VÀ BẢO QUẢN</a></li>
+          <li><a href="#">HƯỚNG DẪN THANH TOÁN</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h6 class="footer-heading">NEWSLETTER</h6>
+        <div class="footer-divider"></div>
+        <p class="footer-newsletter-desc">Đăng ký nhận bản tin để cập nhật những tin tức mới về Li-Ning Distributor in
+          Vietnam</p>
+        <div class="footer-subscribe">
+          <input type="email" placeholder="Địa chỉ email của bạn" />
+          <button>Đăng ký</button>
+        </div>
+        <div class="footer-socials">
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-youtube"></i></a>
+          <a href="#"><i class="bi bi-tiktok"></i></a>
+        </div>
+        <img src="https://theme.hstatic.net/1000312752/1001368650/14/img-gov.png?v=396"
+          alt="Đã thông báo Bộ Công Thương" class="footer-bct" />
+      </div>
+
+    </div>
+    <div class="footer-bottom">
+      <p>Li-Ning Distributor in Vietnam &nbsp;|&nbsp; CÔNG TY TNHH QUỐC TẾ HẢI LONG &nbsp;|</p>
+      <p>Hotline : 1900633083 &nbsp;|&nbsp; <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="325b5c545d1c5e5b5c5b5c55445c72555f535b5e1c515d5f">[email&#160;protected]</a></p>
+      <p>| Địa Chỉ : T2,Khối DVTM, Tòa Handiresco, 31 Lê Văn Lương, Phường Thanh Xuân, Thành Phố Hà Nội, Việt Nam
+        MST/ĐKKD/QĐTL:0106129772 cấp lần đầu: ngày 21 tháng 03 năm 2013 tại Sở kế hoạch và Đầu tư TP. Hà Nội</p>
+      <p>| © Bản quyền thuộc về <a href="#">Li-Ning Distributor in Vietnam</a> | <a href="#">Powered by Haravan</a></p>
+    </div>
+  </footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
